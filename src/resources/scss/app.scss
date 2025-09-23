@@ -1,9 +1,12 @@
-@import 'variables';
+@use 'variables';
 
-h1{
-    color: $red-color;
+h1 {
+  color: variables.$primary-color;
 }
 
-h2{
-    color: green;
+h2 {
+  color: variables.$secondary-color;
+}
+body {
+  font-family: variables.$font-stack;
 }
